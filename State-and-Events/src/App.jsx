@@ -25,7 +25,7 @@ export default function App() {
     }
 
     setError("");
-    alert("Login Successful ✅");
+    alert("Login Successful");
     setEmail("");
     setPassword("");
   };
